@@ -1,4 +1,4 @@
-﻿using StandardAssets.Characters.Common;
+using StandardAssets.Characters.Common;
 using UnityEngine;
 
 namespace StandardAssets.Characters.Examples.SimpleMovementController

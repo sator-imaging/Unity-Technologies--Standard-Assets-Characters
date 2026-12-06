@@ -1,4 +1,4 @@
-﻿using StandardAssets.Characters.Physics;
+using StandardAssets.Characters.Physics;
 using UnityEngine;
 using UnityEngine.Serialization;
 

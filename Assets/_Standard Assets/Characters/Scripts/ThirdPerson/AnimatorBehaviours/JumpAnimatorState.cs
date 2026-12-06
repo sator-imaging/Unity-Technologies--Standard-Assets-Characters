@@ -1,4 +1,4 @@
-﻿
+
 using UnityEngine;
 
 namespace StandardAssets.Characters.ThirdPerson.AnimatorBehaviours

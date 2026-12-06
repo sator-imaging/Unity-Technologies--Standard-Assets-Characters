@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using StandardAssets.Characters.Common;
 using StandardAssets.Characters.Effects;
 using UnityEngine;

@@ -1,4 +1,4 @@
-﻿using StandardAssets.Characters.Common;
+using StandardAssets.Characters.Common;
 using StandardAssets.Characters.Physics;
 using UnityEngine;
 

@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using StandardAssets.Characters.Editor;
 using UnityEditor;
 using UnityEngine;
