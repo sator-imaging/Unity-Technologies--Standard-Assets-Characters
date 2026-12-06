@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Cinemachine;
 using UnityEngine;
 #if UNITY_EDITOR

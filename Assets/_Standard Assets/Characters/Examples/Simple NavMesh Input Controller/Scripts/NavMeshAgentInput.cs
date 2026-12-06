@@ -1,4 +1,4 @@
-﻿using StandardAssets.Characters.ThirdPerson;
+using StandardAssets.Characters.ThirdPerson;
 using UnityEngine;
 using UnityEngine.AI;
 

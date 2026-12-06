@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using StandardAssets.Characters.Helpers;
 using UnityEngine;
 

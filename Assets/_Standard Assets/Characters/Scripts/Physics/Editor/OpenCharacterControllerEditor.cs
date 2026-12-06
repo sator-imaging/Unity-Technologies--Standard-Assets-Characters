@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using StandardAssets.Characters.Physics;
 using UnityEditor;
 using UnityEngine;

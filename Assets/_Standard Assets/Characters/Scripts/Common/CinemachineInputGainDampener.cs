@@ -1,4 +1,4 @@
-﻿using Cinemachine;
+using Cinemachine;
 using Cinemachine.Utility;
 using UnityEngine;
 
